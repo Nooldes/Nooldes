@@ -17,6 +17,7 @@ I build user-friendly web apps, AI-powered tools and the occasional ML model. My
 **Frontend:** React · HTML/CSS
 **Backend:** Node.js · PostgreSQL
 **Cloud:** AWS (boto3, Price List API) · GitHub Actions
+**AI:** Claude API (structured outputs) · Notion API
 **ML / Data:** PyTorch · NumPy · Google Colab · HPC (Slurm)
 **Design:** Figma · user research · prototyping
 **Tools:** Git · Linux/WSL · VS Code
@@ -27,6 +28,9 @@ I build user-friendly web apps, AI-powered tools and the occasional ML model. My
 
 **[WiseAccess](https://github.com/Nooldes/wiseaccess)**: TLS certificate monitoring tool with a Chrome extension and admin dashboard
 `React` `Node.js` `PostgreSQL` `Figma` · *My role: UI designer & frontend developer*
+
+**[Meeting Notes AI](https://github.com/Nooldes/meeting-notes-ai)** ![ci](https://github.com/Nooldes/meeting-notes-ai/actions/workflows/ci.yml/badge.svg): turns Zoom/Teams transcripts into summaries, decisions and action items with the Claude API, and publishes them to Notion
+`TypeScript` `Claude API` `Notion API` `Vitest` `GitHub Actions`
 
 **[AWS EC2 Cost Estimator](https://github.com/Nooldes/aws-cost-estimator)** ![tests](https://github.com/Nooldes/aws-cost-estimator/actions/workflows/tests.yml/badge.svg): estimates monthly EC2 costs from live AWS Price List data, validates input and flags pricing problems
 `Python` `boto3` `unittest` `GitHub Actions`
